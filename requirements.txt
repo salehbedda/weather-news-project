@@ -1,0 +1,6 @@
+# Versions recorded in the historical notebook; not newly tested.
+requests==2.31.0
+pandas==2.2.2
+matplotlib==3.8.3
+python-dotenv==1.0.1
+jupyter>=1,<2
